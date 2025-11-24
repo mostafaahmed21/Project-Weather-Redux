@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Project-Weather-Redux/static/css/main.2cbcc635.css",
+    "main.js": "/Project-Weather-Redux/static/js/main.6a68b538.js",
+    "static/js/453.d4052f9e.chunk.js": "/Project-Weather-Redux/static/js/453.d4052f9e.chunk.js",
+    "static/js/38.d9480e4a.chunk.js": "/Project-Weather-Redux/static/js/38.d9480e4a.chunk.js",
+    "static/media/IBMPlexSansArabic-Medium.ttf": "/Project-Weather-Redux/static/media/IBMPlexSansArabic-Medium.7ea5d2a7454b9dcf94d6.ttf",
+    "static/media/IBMPlexSansArabic-Light.ttf": "/Project-Weather-Redux/static/media/IBMPlexSansArabic-Light.aa55eba7688dd5e192a3.ttf",
+    "static/media/IBMPlexSansArabic-Regular.ttf": "/Project-Weather-Redux/static/media/IBMPlexSansArabic-Regular.384cad38115f7532a957.ttf",
+    "index.html": "/Project-Weather-Redux/index.html",
+    "main.2cbcc635.css.map": "/Project-Weather-Redux/static/css/main.2cbcc635.css.map",
+    "main.6a68b538.js.map": "/Project-Weather-Redux/static/js/main.6a68b538.js.map",
+    "453.d4052f9e.chunk.js.map": "/Project-Weather-Redux/static/js/453.d4052f9e.chunk.js.map",
+    "38.d9480e4a.chunk.js.map": "/Project-Weather-Redux/static/js/38.d9480e4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2cbcc635.css",
+    "static/js/main.6a68b538.js"
+  ]
+}
